@@ -1,0 +1,12 @@
+
+version: "3.8"
+services:
+db:
+    image: "postgres 15"
+    container_name: "Auth_db"
+    enviroment:
+    POSTGRES_USER: ${user}
+    POSTGRES_PASSWORD: ${pasword}
+    POSTGRES_DB: ${bd}
+ports:
+ -"5432:5432"
