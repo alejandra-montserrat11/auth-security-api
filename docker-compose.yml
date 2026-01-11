@@ -6,7 +6,7 @@ db:
     container_name: "Auth_db"
     enviroment:
     POSTGRES_USER: ${user}
-    POSTGRES_PASSWORD: ${pasword}
+    POSTGRES_PASSWORD: ${password}
     POSTGRES_DB: ${bd}
 ports:
  -"5432:5432"
